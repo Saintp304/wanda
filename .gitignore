@@ -1,0 +1,18 @@
+# Wanda runtime — never commit these
+workspaces/
+cache/
+.wanda_state.json
+.wanda_modules.json
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
