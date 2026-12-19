@@ -1,6 +1,6 @@
 # Wanda - personal hacking console
 
-144 modules. Termux-native. Zero pip hell.
+146 modules. Termux-native. Zero pip hell.
 
 Full-pipeline: recon → web vulns → API → OSINT → infra → creds → exploit → post-exploit → report.
 
@@ -55,7 +55,7 @@ wanda> report all
 
 ## Status
 
-Modules: 144
+Modules: 146
 Categories: 12
 Python: 3.9+
 Platforms: Termux, Linux, macOS
